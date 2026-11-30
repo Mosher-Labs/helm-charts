@@ -33,7 +33,7 @@ repos:
     hooks:
       - id: actionlint-docker
   - repo: https://github.com/bridgecrewio/checkov
-    rev: 3.2.350
+    rev: f4959ad5a8eb49dfc14078232d1613fffb6b493b  # frozen: 3.2.350
     hooks:
       - id: checkov_container
   - repo: https://github.com/compilerla/conventional-pre-commit
